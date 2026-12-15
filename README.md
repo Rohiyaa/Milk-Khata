@@ -43,7 +43,7 @@ An intelligent Android application designed to automate the tracking and managem
 ### Option 2: Build from Source
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/RohitSingh-04/Milk-Khata.git](https://github.com/RohitSingh-04/Milk-Khata.git)
+   git clone [https://github.com/Rohiyaa/Milk-Khata.git](https://github.com/Rohiyaa/Milk-Khata.git)
    ```
 2. Open the project in Android Studio.
 3. Allow Gradle to sync and download the required dependencies (Room, ML Kit, MPAndroidChart).
@@ -51,5 +51,5 @@ An intelligent Android application designed to automate the tracking and managem
 
 ##👨‍💻 Developer
 Rohit Singh
-- GitHub: @RohitSingh-04
+- GitHub: @Rohiyaa
 - LinkedIn: linkedin.com/in/rohiyaa

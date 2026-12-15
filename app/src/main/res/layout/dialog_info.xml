@@ -15,7 +15,7 @@
     <Button android:id="@+id/btn_export_csv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Export Data to CSV" android:backgroundTint="#4CAF50" android:drawableStart="@android:drawable/ic_menu_save" android:paddingStart="16dp" android:layout_marginBottom="24dp"/>
 
     <!-- GitHub Link -->
-    <TextView android:id="@+id/tv_github" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="github.com/RohitSingh-04" android:textSize="16sp" android:padding="12dp" android:drawableStart="@android:drawable/ic_menu_myplaces" android:drawablePadding="16dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:autoLink="web"/>
+    <TextView android:id="@+id/tv_github" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="github.com/Rohiyaa" android:textSize="16sp" android:padding="12dp" android:drawableStart="@android:drawable/ic_menu_myplaces" android:drawablePadding="16dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:autoLink="web"/>
 
     <!-- LinkedIn Link -->
     <TextView android:id="@+id/tv_linkedin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="linkedin.com/in/rohiyaa" android:textSize="16sp" android:padding="12dp" android:drawableStart="@android:drawable/ic_menu_share" android:drawablePadding="16dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:autoLink="web"/>
